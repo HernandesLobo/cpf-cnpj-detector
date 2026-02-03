@@ -1,0 +1,12 @@
+{
+    "version": "0.2.0",
+    "configurations": [
+        {
+            "type": "java",
+            "name": "Rodar Main",
+            "request": "launch",
+            "mainClass": "br.com.hernandes.Main",
+            "cwd": "${workspaceFolder}/src"
+        }
+    ]
+}
